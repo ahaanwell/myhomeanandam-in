@@ -1,5 +1,6 @@
 import AboutDeveloper from "@/components/AboutDeveloper";
 import AmenitiesSection from "@/components/AmenitiesSection";
+import BangaloreSection from "@/components/BangaloreSection";
 import BlogSection from "@/components/BlogsSection";
 import EMICalculator from "@/components/Emicalculator";
 import FaqSection from "@/components/FaqSection";
@@ -12,7 +13,11 @@ import MasterPlanSection from "@/components/MasterPlanSection";
 import PriceListSection from "@/components/PriceListSection";
 import ProjectHighlights from "@/components/ProjectHighlights";
 import ReraLegalAndApproval from "@/components/ReraLegalAndApproval";
+import SarjapurSection from "@/components/SarjapurSection";
+import WhitefieldSection from "@/components/WhitefieldSection";
 import { SITE_URL, HOME_TITLE, HOME_DESCRIPTION, projectNode } from "@/lib/seo";
+
+export const dynamic = "force-dynamic";
 
 // Title, description and social tags come from the root layout defaults
 export const metadata = {
@@ -31,7 +36,7 @@ export const metadata = {
     "My Home Anandam 3 BHK",
     "My Home Anandam 4 BHK",
     "pre launch apartments Whitefield Hoskote Road",
-    "2, 3 and 4 BHK apartments East Bangalore",
+    "2, 3 and 4 BHK apartments East Bengaluru",
   ],
 };
 
@@ -56,23 +61,23 @@ const homeSchema = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "What is the entire township area of My Home Anandam Whitefield?",
-          acceptedAnswer: { "@type": "Answer", text: "The project covers around 53 acres, including 45 acres of residential development and 8 acres of commercial space, with approximately 70% open space." },
+          name: "What is the entire project area of My Home Anandam Whitefield?",
+          acceptedAnswer: { "@type": "Answer", text: "My Home Anandam is spread across 52 acres, with approximately 80% open space." },
         },
         {
           "@type": "Question",
           name: "How many towers and flats are there at My Home Anandam Whitefield?",
-          acceptedAnswer: { "@type": "Answer", text: "The township will have 27 buildings in total, including 8 towers in the initial phase, as well as around 5,000 houses across the complex." },
+          acceptedAnswer: { "@type": "Answer", text: "The project has 8 towers with approximately 1,840 homes. Each tower offers 4 or 6 apartments per floor." },
         },
         {
           "@type": "Question",
           name: "What is the current project status?",
-          acceptedAnswer: { "@type": "Answer", text: "My Home Codename Anandam is a new launch project, with possession scheduled for 2029." },
+          acceptedAnswer: { "@type": "Answer", text: "My Home Anandam is a pre-launch apartment project. Possession details are coming soon." },
         },
         {
           "@type": "Question",
-          name: "What is the RERA number for My Home Anandam Whitefield?",
-          acceptedAnswer: { "@type": "Answer", text: "The project is now in the Expression of Interest (EOI) stage, while Karnataka RERA registration is pending. Buyers should check the status on the official Karnataka RERA site before making any payments." },
+          name: "What is the RERA status for My Home Anandam Whitefield?",
+          acceptedAnswer: { "@type": "Answer", text: "Karnataka RERA approval has been applied for. Buyers should verify the current registration status on the official Karnataka RERA portal before making any payment." },
         },
         {
           "@type": "Question",
@@ -100,6 +105,9 @@ export default function Home() {
     <AmenitiesSection/>
     <GallerySection/>
     <LocationSection/>
+    <WhitefieldSection/>
+    <SarjapurSection/>
+    <BangaloreSection/>
     <InvestmentSection/>
     <ReraLegalAndApproval/>
     <AboutDeveloper/>

@@ -4,17 +4,17 @@ import { useState } from "react";
 import { FaTimes, FaChevronLeft, FaChevronRight, FaExpand } from "react-icons/fa";
 
 const galleryImages = [
-  { id: 1,  src: "./images/banners/myhomeanandam.webp",  alt: "My Home Anandam high-rise towers on Whitefield–Hoskote Road, East Bangalore" },
-  { id: 2,  src: "./images/banners/my-home-anandam.webp",  alt: "My Home Anandam aerial view with clubhouse, swimming pool and landscaped grounds" },
-  { id: 3,  src: "./images/banners/my-homeanandam.webp",  alt: "My Home Anandam township aerial view along Whitefield–Hoskote Road" },
-  { id: 4,  src: "./images/gallery/image1.webp",  alt: "My Home Anandam residential towers surrounded by greenery" },
-  { id: 5,  src: "./images/gallery/image2.webp",  alt: "My Home Anandam apartment living and dining room interior" },
-  { id: 6,  src: "./images/gallery/image3.webp",  alt: "My Home Anandam living room with balcony view" },
-  { id: 7,  src: "./images/gallery/image4.webp",  alt: "My Home Anandam spacious 4 BHK living area interior" },
-  { id: 8,  src: "./images/gallery/image5.webp",  alt: "My Home Anandam clubhouse with swimming pool and deck" },
+  { id: 1,  src: "/images/banners/myhomeanandam.webp",  alt: "My Home Anandam high-rise towers on Whitefield–Hoskote Main Road, East Bengaluru" },
+  { id: 2,  src: "/images/banners/my-home-anandam.webp",  alt: "My Home Anandam aerial view with clubhouse, swimming pool and landscaped grounds" },
+  { id: 3,  src: "/images/banners/my-homeanandam.webp",  alt: "My Home Anandam apartment community aerial view along Whitefield–Hoskote Main Road" },
+  { id: 4,  src: "/images/gallery/image1.webp",  alt: "My Home Anandam residential towers surrounded by greenery" },
+  { id: 5,  src: "/images/gallery/image2.webp",  alt: "My Home Anandam apartment living and dining room interior" },
+  { id: 6,  src: "/images/gallery/image3.webp",  alt: "My Home Anandam living room with balcony view" },
+  { id: 7,  src: "/images/gallery/image4.webp",  alt: "My Home Anandam spacious 4 BHK living area interior" },
+  { id: 8,  src: "/images/gallery/image5.webp",  alt: "My Home Anandam clubhouse with swimming pool and deck" },
 ];
 
-export default function GallerySection() {
+export default function GallerySection({ showHeading = true }) {
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
   const openLightbox = (index) => setLightboxIndex(index);
@@ -35,18 +35,22 @@ export default function GallerySection() {
   return (
     <section
       id="gallery"
-      aria-labelledby="gallery-heading"
+      aria-labelledby={showHeading ? "gallery-heading" : undefined}
+      aria-label={showHeading ? undefined : "My Home Anandam project gallery"}
       className="w-full bg-white pt-14 px-3 md:px-0"
     >
       <div className="max-w-5xl mx-auto">
-        <h2
-          id="gallery-heading"
-          className="text-xl md:text-2xl font-semibold text-gray-900 text-center mb-2"
-        >
-          My Home Anandam Gallery
-        </h2>
-
-        <div className="w-full h-px bg-gray-200 mb-10" />
+        {showHeading && (
+          <>
+            <h2
+              id="gallery-heading"
+              className="text-xl md:text-2xl font-semibold text-gray-900 text-center mb-2"
+            >
+              My Home Anandam Gallery
+            </h2>
+            <div className="w-full h-px bg-gray-200 mb-10" />
+          </>
+        )}
 
         <div
           className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4"

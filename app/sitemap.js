@@ -32,6 +32,10 @@ export default async function sitemap() {
     { path: "/location", priority: 0.8, changeFrequency: "monthly" },
     { path: "/master-plan", priority: 0.8, changeFrequency: "monthly" },
     { path: "/amenities", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/gallery", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/privacy-policy", priority: 0.4, changeFrequency: "yearly" },
+    { path: "/disclaimer", priority: 0.4, changeFrequency: "yearly" },
+    { path: "/contact", priority: 0.7, changeFrequency: "monthly" },
   ].map(({ path, priority, changeFrequency }) => ({
     url: new URL(path, SITE_URL).toString(),
     priority,

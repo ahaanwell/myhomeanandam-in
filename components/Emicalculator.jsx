@@ -96,7 +96,7 @@ export default function EMICalculator() {
   </p>
 
   <p>
-    Buyers should consider maintenance fees, household costs, current loans and other financial obligations when determining whether a home is affordable. It is also recommended that buyers save for registration, interior design, moving costs and other unexpected expenses. Borrowing from a bank is different than being told to borrow as much money as possible. Regardless of whether household costs increase or income decreases, the monthly payment should remain manageable.
+    Buyers should consider <b><a href="https://www.myhomeanandam.in/maintenance-charges-monthly-and-annual-cost" className="text-blue-800">maintenance charges</a></b>, household costs, current loans and other financial obligations when determining whether a home is affordable. It is also recommended that buyers save for registration, interior design, moving costs and other unexpected expenses. Borrowing from a bank is different than being told to borrow as much money as possible. Regardless of whether household costs increase or income decreases, the monthly payment should remain manageable.
   </p>
 </div>
 

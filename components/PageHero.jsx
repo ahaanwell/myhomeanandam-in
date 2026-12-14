@@ -1,3 +1,4 @@
+import { CurrentDate } from "@/lib/utils";
 import Link from "next/link";
 
 export default function PageHero({ title }) {
@@ -21,6 +22,12 @@ export default function PageHero({ title }) {
           </Link>
           <span className="mx-2">/</span>
           <span>{title}</span>
+          <p className="text-sm mt-1 lg:text-white/70">
+                        <span className="font-semibold lg:text-white/90">
+                          Last Updated:
+                        </span>{" "}
+                        {CurrentDate()}
+                      </p>
         </div>
       </div>
 

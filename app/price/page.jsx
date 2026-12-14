@@ -43,7 +43,7 @@ const FAQS = [
   },
   {
     q: "Is My Home Anandam currently in the pre-launch phase?",
-    a: "Yes. My Home Anandam is in the pre-launch stage with launch updates expected in 2027. Buyers should verify the latest approvals and RERA registration details before booking.",
+    a: "Yes. My Home Anandam is in the pre-launch stage. Buyers should verify the latest approvals and RERA application status before booking.",
   },
 ];
 

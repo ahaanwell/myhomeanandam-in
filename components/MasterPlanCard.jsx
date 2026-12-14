@@ -6,7 +6,7 @@ export default function MasterPlanCard() {
       <div className="relative w-full aspect-5/3 bg-gray-100 overflow-hidden">
         <img
           src="/images/master-plan.webp"
-          alt="My Home Anandam master plan – 27 towers on 52.5 acres, Whitefield–Hoskote Road, Bengaluru"
+          alt="My Home Anandam master plan – 8 towers on 52 acres, Whitefield–Hoskote Main Road, Bengaluru"
           title="My Home Anandam Master Plan"
           width={1250}
           height={750}

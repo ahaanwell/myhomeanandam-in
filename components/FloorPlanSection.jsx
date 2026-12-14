@@ -26,36 +26,36 @@ export default function FloorPlanSection() {
   </p>
 
   <p>
-    The proposed apartment types include <strong>2, 3 &amp; 4 BHK apartments</strong>. This variety has been designed to meet the needs of many different types of households, including those who have very little need for extra space (such as couples or small families) up to those who require multiple bedrooms due to having a large family. The indicative sizes that are currently being used for the project range from approximately <strong>1,240 sq. ft.</strong> for smaller apartments to approximately <strong>2,600 sq. ft.</strong> for larger apartments. Please note that these numbers are subject to change based on the final unit schedule and therefore, exact measurements and areas may vary depending on the type of apartment.
+    The proposed apartment types include <strong>2, 3 &amp; 4 BHK apartments</strong>. This variety has been designed to meet the needs of many different types of households. The general unit-size range is <strong>1,200 to 2,600 sq. ft.</strong>.
   </p>
 </div>
         <FloorPlanCards />
         <div className="space-y-6 text-gray-800 mt-6">
   <h2 className="text-2xl font-bold">My Home Anandam Floor Plan Details</h2>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
-    <thead>
+  <table className="floor-plan-table block sm:table w-full border-collapse border border-gray-300 text-left">
+    <thead className="hidden sm:table-header-group">
       <tr>
         <th className="border border-gray-300 px-4 py-2">Apartment Configuration</th>
         <th className="border border-gray-300 px-4 py-2">Indicative Size</th>
         <th className="border border-gray-300 px-4 py-2">Suitable For</th>
       </tr>
     </thead>
-    <tbody>
-      <tr>
-        <td className="border border-gray-300 px-4 py-2">2 BHK</td>
-        <td className="border border-gray-300 px-4 py-2">1,240–1,300 sq. ft.</td>
-        <td className="border border-gray-300 px-4 py-2">Couples, small families and professionals</td>
+    <tbody className="block sm:table-row-group">
+      <tr className="block sm:table-row mb-4 sm:mb-0 border border-gray-300 sm:border-0">
+        <td data-label="Apartment Configuration" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">2 BHK</td>
+        <td data-label="Indicative Size" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">1,240–1,300 sq. ft.</td>
+        <td data-label="Suitable For" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">Couples, small families and professionals</td>
       </tr>
-      <tr>
-        <td className="border border-gray-300 px-4 py-2">3 BHK</td>
-        <td className="border border-gray-300 px-4 py-2">1,600–2,000 sq. ft.</td>
-        <td className="border border-gray-300 px-4 py-2">Growing families and households needing extra space</td>
+      <tr className="block sm:table-row mb-4 sm:mb-0 border border-gray-300 sm:border-0">
+        <td data-label="Apartment Configuration" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">3 BHK</td>
+        <td data-label="Indicative Size" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">1,600–2,000 sq. ft.</td>
+        <td data-label="Suitable For" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">Growing families and households needing extra space</td>
       </tr>
-      <tr>
-        <td className="border border-gray-300 px-4 py-2">4 BHK</td>
-        <td className="border border-gray-300 px-4 py-2">2,300–2,600 sq. ft.</td>
-        <td className="border border-gray-300 px-4 py-2">Larger families and buyers seeking additional rooms</td>
+      <tr className="block sm:table-row mb-4 sm:mb-0 border border-gray-300 sm:border-0">
+        <td data-label="Apartment Configuration" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">4 BHK</td>
+        <td data-label="Indicative Size" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">2,300–2,600 sq. ft.</td>
+        <td data-label="Suitable For" className="block sm:table-cell border-b sm:border border-gray-300 px-4 py-2 before:content-[attr(data-label)] before:block before:text-xs before:font-semibold before:text-gray-500 before:mb-1 sm:before:hidden">Larger families and buyers seeking additional rooms</td>
       </tr>
     </tbody>
   </table>
@@ -81,7 +81,7 @@ export default function FloorPlanSection() {
   </p>
 
   <p>
-    Parents and kids can live together in a three-bedroom apartment, with a separate room for guests, work, or study. The arrangement of the third bedroom is particularly important. Some families may prefer it near the other bedrooms, while others may want it closer to the sitting area for use as a home office.
+    Parents and kids can live together in a three-bedroom apartment, with a separate room for guests, work, or study. The arrangement of the third bedroom is particularly important. Some families may prefer it near the other bedrooms, while others may want it closer to the sitting area for use as a home <a href="https://www.myhomeanandam.in/office" className="text-blue-800 font-bold">office</a>.
   </p>
 
   <p>

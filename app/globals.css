@@ -142,6 +142,71 @@ body {
   font-family: monospace;
 }
 
+@media (max-width: 639px) {
+  .master-plan-table,
+  .floor-plan-table,
+  .responsive-table {
+    display: block;
+    width: 100%;
+  }
+
+  .master-plan-table thead,
+  .floor-plan-table thead,
+  .responsive-table thead {
+    display: none;
+  }
+
+  .master-plan-table tbody,
+  .master-plan-table tr,
+  .master-plan-table td,
+  .floor-plan-table tbody,
+  .floor-plan-table tr,
+  .floor-plan-table td,
+  .responsive-table tbody,
+  .responsive-table tr,
+  .responsive-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .responsive-table th[scope="row"] {
+    display: block;
+    width: 100%;
+    border-bottom: 0;
+  }
+
+  .master-plan-table tr,
+  .floor-plan-table tr,
+  .responsive-table tr {
+    margin-bottom: 1rem;
+    border: 1px solid #d1d5db;
+  }
+
+  .master-plan-table td,
+  .floor-plan-table td,
+  .responsive-table td {
+    border: 0;
+    border-bottom: 1px solid #d1d5db;
+  }
+
+  .master-plan-table td:last-child,
+  .floor-plan-table td:last-child,
+  .responsive-table td:last-child {
+    border-bottom: 0;
+  }
+
+  .master-plan-table td::before,
+  .floor-plan-table td::before,
+  .responsive-table td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.25rem;
+    color: #6b7280;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+}
+
 .blog-content pre code {
   background: transparent;
   color: inherit;

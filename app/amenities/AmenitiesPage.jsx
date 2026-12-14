@@ -8,13 +8,22 @@ import { ExtLink, IntLink } from "@/components/SeoLinks";
 const projectDetails = [
   ["Project Name", "My Home Anandam"],
   ["Developer", "My Home Group"],
+  ["Project Type", "Apartment"],
   ["Location", "Whitefield–Hoskote Main Road, East Bengaluru"],
-  ["Land Area", "52.5 Acres"],
-  ["Towers", "27 Towers"],
-  ["Clubhouse", "Approx. 110,000 sq. ft."],
-  ["Amenities", "250+ Planned Amenities"],
+  ["Land Area", "52 Acres"],
+  ["Towers", "8 Towers"],
+  ["Tower Floors", "38 to 44 Storeys"],
+  ["Floor Structure", "3B + G + 38 to 48"],
+  ["Total Units", "Approximately 1,840 Homes"],
+  ["Unit Sizes", "1,200 to 2,600 sq. ft."],
+  ["Open Space", "80%"],
+  ["Clubhouse", "50,000 sq. ft."],
+  ["Amenities", "40+ Indoor & Outdoor Amenities"],
+  ["Car Parking", "1,636 Spaces Proposed"],
   ["Configurations", "2, 3 & 4 BHK Apartments"],
-  ["Project Status", "Pre Launch 2027"],
+  ["Approvals", "RERA Applied"],
+  ["Project Status", "Pre Launch"],
+  ["Possession", "Coming Soon"],
 ];
 
 function AmenitiesPage() {
@@ -26,13 +35,14 @@ function AmenitiesPage() {
           <PageHero title={"Amenities"} />
         </div>
         <div className="max-w-5xl mx-auto py-10">
-          <h1 className="text-2xl md:text-3xl font-bold text-gray-800 text-center">
+          <h1 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-2">
             My Home Anandam Amenities
           </h1>
+          <div className="w-full h-px bg-gray-200 mb-6" />
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
   <p>
-    The <strong>amenities at My Home Anandam</strong> have been designed to provide residents with opportunities for daily recreation, fitness and social interaction in a large residential community located on <strong>Whitefield–Hoskote Main Road</strong>, <strong>East Bengaluru</strong>. This development includes residential towers as well as landscaped areas, shared recreational facilities and a large clubhouse; therefore, how these amenities are distributed and accessed is an important factor for potential homebuyers. <IntLink href="/">My Home Anandam</IntLink> by <ExtLink href="https://www.myhomeconstructions.com/">My Home Group</ExtLink> is being developed on approximately <strong>52.5 acres</strong> and there are over <strong>250 amenities</strong> planned for the entire development.
+    The <strong>amenities at My Home Anandam</strong> have been designed to provide residents with opportunities for daily recreation, fitness and social interaction in a large residential community located on <strong>Whitefield–Hoskote Main Road</strong>, <strong>East Bengaluru</strong>. The <strong>52-acre</strong> development includes 8 residential towers, approximately <strong>80% open space</strong>, a <strong>50,000 sq. ft. clubhouse</strong> and <strong>40+ indoor and outdoor amenities</strong>. The project is developed by <IntLink href="/my-home-group">My Home Group</IntLink>.
   </p>
 
   <p>
@@ -57,7 +67,7 @@ function AmenitiesPage() {
     My Home Anandam Project Details at a Glance
   </h2>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
     <caption className="sr-only">My Home Anandam project and amenity details</caption>
     <tbody>
       {projectDetails.map(([label, value]) => (
@@ -92,7 +102,7 @@ function AmenitiesPage() {
   </h2>
 
   <p>
-    The proposed <ExtLink href="https://en.wikipedia.org/wiki/Clubhouse">clubhouse</ExtLink> is about <strong>110,000 sq. ft.</strong> and is designed to provide an indoor shared space for all residents.
+    The proposed <ExtLink href="https://en.wikipedia.org/wiki/Clubhouse">clubhouse</ExtLink> is <strong>50,000 sq. ft.</strong> and is designed to provide an indoor shared space for all residents.
   </p>
 
   <p>
@@ -203,15 +213,15 @@ function AmenitiesPage() {
   </p>
 
   <h2 className="text-2xl font-bold">
-    Integrated Retail and Everyday Convenience
+    Everyday Convenience and Amenity Access
   </h2>
 
   <p>
-    <strong>Retail facilities</strong> will be located near the entrance to this development. These facilities may provide easy access to certain types of daily service needs based upon what type of business opens up in these facilities.
+    Buyers should evaluate how easily they can reach the clubhouse, landscaped areas and shared amenities from their chosen tower.
   </p>
 
   <p>
-    However, the availability of retail should be evaluated separately from residential amenities. Buyers should look at the distance between their home and the nearest retail area, how they will get to that retail area, and how visitors are managed. Additionally, the final design should clearly show how commercial activities are separated from residential circulation so that buyers can understand possible issues related to traffic, noise and privacy. Learn more about the surroundings on the <IntLink href="/location">My Home Anandam location</IntLink> page.
+    The final plan should clearly show pedestrian links, vehicle separation, emergency access and the distance from each residential tower to the shared facilities. Learn more about the surroundings on the <IntLink href="/location">My Home Anandam location</IntLink> page.
   </p>
 
   <h2 className="text-2xl font-bold">
@@ -239,12 +249,16 @@ function AmenitiesPage() {
       <strong>Maintenance:</strong> Understand recurring maintenance costs and responsibility for common facilities.
     </li>
     <li>
-      <strong>Approval status:</strong> Confirm applicable RERA registration and approved project documentation.
+      <strong>Approval status:</strong> Confirm the <IntLink href="/rera">RERA application status</IntLink> and approved project documentation.
     </li>
   </ul>
 
   <p>
-    Amenities are only one part of the decision. Compare the <IntLink href="/floor-plan">My Home Anandam floor plans</IntLink> and the latest <IntLink href="/price">My Home Anandam price</IntLink> to see which <strong>2, 3 &amp; 4 BHK apartment</strong> best fits your needs.
+    Amenities are only one part of the decision. Compare the <IntLink href="/floor-plan">My Home Anandam floor plans</IntLink>, the latest <IntLink href="/price">My Home Anandam price</IntLink> and the <IntLink href="/gallery">My Home Anandam gallery</IntLink> to see which <strong>2, 3 &amp; 4 BHK apartment</strong> best fits your needs.
+  </p>
+
+  <p>
+    For more project guidance, read the <IntLink href="/#blogs">latest My Home Anandam articles</IntLink>.
   </p>
 </div>
 <div className="space-y-6 text-gray-800 mt-6">
@@ -255,7 +269,7 @@ function AmenitiesPage() {
   </h3>
 
   <p>
-    More than 250 amenities are planned across the 52.5-acre My Home Anandam development on Whitefield–Hoskote Main Road, East Bengaluru.
+    40+ indoor and outdoor amenities are planned across the 52-acre My Home Anandam development on Whitefield–Hoskote Main Road, East Bengaluru.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -263,7 +277,7 @@ function AmenitiesPage() {
   </h3>
 
   <p>
-    The proposed clubhouse at My Home Anandam is approximately 110,000 sq. ft., designed as a shared indoor space for all residents.
+    The proposed clubhouse at My Home Anandam is 50,000 sq. ft., designed as a shared indoor space for all residents.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -283,11 +297,11 @@ function AmenitiesPage() {
   </p>
 
   <h3 className="text-xl font-bold">
-    5. Will there be retail shops at My Home Anandam?
+    5. How should buyers evaluate amenity access?
   </h3>
 
   <p>
-    Yes. Retail facilities are planned near the entrance of the development, separate from the residential amenity areas.
+    Check the distance from the chosen tower, pedestrian links, vehicle separation and the final approved access plan.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -295,7 +309,7 @@ function AmenitiesPage() {
   </h3>
 
   <p>
-    No. My Home Anandam is in the pre-launch phase, so buyers should verify the final amenity schedule, approved plans and RERA registration before booking.
+    No. My Home Anandam is in the <IntLink href="/launch-date">pre-launch phase</IntLink>, so buyers should verify the final amenity schedule, approved plans and RERA application status before booking.
   </p>
 </div>
         </div>

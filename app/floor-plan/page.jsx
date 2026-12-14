@@ -22,7 +22,7 @@ const PAGE = {
 const FAQS = [
   {
     q: "What apartment configurations are available in the My Home Anandam floor plan?",
-    a: "My Home Anandam offers 2, 3 & 4 BHK apartments, with indicative sizes ranging from approximately 1,240 sq. ft. to 2,600 sq. ft.",
+    a: "My Home Anandam offers 2, 3 & 4 BHK apartments. The general size range is 1,200 to 2,600 sq. ft.",
   },
   {
     q: "What is the size of the My Home Anandam 2 BHK floor plan?",

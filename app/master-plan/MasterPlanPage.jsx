@@ -8,14 +8,22 @@ import { ExtLink, IntLink } from "@/components/SeoLinks";
 const projectDetails = [
   ["Project Name", "My Home Anandam"],
   ["Developer", "My Home Group"],
+  ["Project Type", "Apartment"],
   ["Location", "Whitefield–Hoskote Road, East Bengaluru"],
-  ["Land Area", "52.5 Acres"],
-  ["Towers", "27 Towers"],
-  ["Total Units", "5200+ Units"],
-  ["Clubhouse", "Approx. 110,000 sq. ft."],
-  ["Amenities", "250+ Planned Amenities"],
+  ["Land Area", "52 Acres"],
+  ["Towers", "8 Towers"],
+  ["Tower Floors", "38 to 44 Storeys"],
+  ["Floor Structure", "3B + G + 38 to 48"],
+  ["Total Units", "Approximately 1,840 Homes"],
+  ["Unit Sizes", "1,200 to 2,600 sq. ft."],
+  ["Open Space", "80%"],
+  ["Clubhouse", "50,000 sq. ft."],
+  ["Amenities", "40+ Indoor & Outdoor Amenities"],
+  ["Car Parking", "1,636 Spaces Proposed"],
   ["Configurations", "2, 3 & 4 BHK Apartments"],
-  ["Project Status", "Pre Launch 2027"],
+  ["Approvals", "RERA Applied"],
+  ["Project Status", "Pre Launch"],
+  ["Possession", "Coming Soon"],
 ];
 
 function MasterPlanPage() {
@@ -26,17 +34,18 @@ function MasterPlanPage() {
           <PageHero title={"Master Plan"} />
         </div>
         <div className="max-w-5xl mx-auto py-10">
-          <h1 className="text-2xl md:text-3xl font-bold text-gray-800 text-center">
+          <h1 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-2">
             My Home Anandam Master Plan
           </h1>
+          <div className="w-full h-px bg-gray-200 mb-6" />
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
   <p>
-    The <strong>My Home Anandam master plan</strong> is an outline of the proposed arrangement of residential towers, landscaped areas, shared amenities and retail space for a large residential development located on <strong>Whitefield–Hoskote Main Road</strong> in <strong>East Bengaluru</strong>. A prospective home buyer can use the <ExtLink href="https://en.wikipedia.org/wiki/Master_plan">master plan</ExtLink> to understand how the project is organised and how each space will be used in relation to other spaces. <IntLink href="/">My Home Anandam</IntLink> by <ExtLink href="https://www.myhomeconstructions.com/">My Home Group</ExtLink> is being developed on approximately <strong>52.5 acres</strong> and will include <strong>27 residential towers</strong> and more than <strong>5,200 residential units</strong>.
+    The <strong>My Home Anandam master plan</strong> is an outline of the proposed arrangement of residential towers, landscaped areas and shared amenities for a large apartment development located on <strong>Whitefield–Hoskote Main Road</strong> in <strong>East Bengaluru</strong>. <IntLink href="/">My Home Anandam</IntLink> by <IntLink href="/my-home-group">My Home Group</IntLink> is being developed across <strong>52 acres</strong> with <strong>8 towers</strong> and approximately <strong>1,840 homes</strong>. It is part of <IntLink href="/my-home-group-new-project-in-bangalore">My Home Group's new project in Bengaluru</IntLink>.
   </p>
 
   <p>
-    In addition to the residential units, the development is also planning to include a large clubhouse, extensive amenity area, entrance-level retail and a <ExtLink href="https://en.wikipedia.org/wiki/Podium">podium</ExtLink> that is designed to limit vehicle movement. Once the final approved plan is available, it will provide the detail necessary to confirm the exact organisation and distribution of all of these facilities.
+    In addition to the residential units, the development is also planning to include a large clubhouse, extensive amenity area and a <ExtLink href="https://en.wikipedia.org/wiki/Podium">podium</ExtLink> that is designed to limit vehicle movement. Once the final approved plan is available, it will provide the detail necessary to confirm the exact organisation and distribution of all of these facilities.
   </p>
 </div>
 
@@ -49,7 +58,7 @@ function MasterPlanPage() {
     My Home Anandam Project Details at a Glance
   </h2>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
     <caption className="sr-only">My Home Anandam project details</caption>
     <tbody>
       {projectDetails.map(([label, value]) => (
@@ -68,11 +77,11 @@ function MasterPlanPage() {
   </h2>
 
   <p>
-    The purpose of the <strong>My Home Anandam master plan</strong> is to create an organised community of residential units and public spaces in one location. At this level, how the towers are placed, how the residents move about internally, where the green space will be located and what types of public spaces exist can all affect the convenience, privacy and availability of amenities for each resident.
+    The purpose of the <strong>My Home Anandam master plan</strong> is to create an organised community of residential units and public spaces in one location. At this level, how the towers are placed, how the residents move about internally, where the green space will be located and what types of public spaces exist can all affect the convenience, privacy and availability of amenities for each resident. Review the <IntLink href="/map">My Home Anandam map</IntLink> for a visual overview.
   </p>
 
   <p>
-    Due to the combination of high-rise residential buildings and recreational/retail spaces near the entrance, it is important to evaluate the relationship between residential areas and public spaces as opposed to evaluating the project based on its total land area.
+    Due to the combination of high-rise residential buildings and shared recreational spaces, it is important to evaluate the relationship between residential areas and common spaces as opposed to evaluating the project based on its total land area.
   </p>
 
   <p>
@@ -84,7 +93,7 @@ function MasterPlanPage() {
   </h2>
 
   <p>
-    The development is comprised of <strong>27 residential towers</strong>. Each tower will have varying heights; some will be as low as three basements plus a ground floor, while others could reach up to <strong>38–48 floors</strong>. The height of each tower will depend on how many floors are built. How the towers are positioned on-site will greatly impact the quality of the residential experience.
+    The development comprises <strong>8 residential towers</strong>, each proposed at <strong>38 to 44 storeys</strong>. The overall floor structure is <strong>3B + G + 38 to 48</strong>. Each tower offers 4 or 6 apartments per floor.
   </p>
 
   <figure className="space-y-2">
@@ -151,7 +160,7 @@ function MasterPlanPage() {
   </h2>
 
   <p>
-    The proposed development will include a <strong>clubhouse of approximately 110,000 sq. ft.</strong> and more than <strong>250 planned amenities</strong> throughout the community. Explore the full list on the <IntLink href="/amenities">My Home Anandam amenities</IntLink> page.
+    The proposed development will include a <strong>50,000 sq. ft. clubhouse</strong> and <strong>40+ indoor and outdoor amenities</strong> throughout the community. Explore the full list on the <IntLink href="/amenities">My Home Anandam amenities</IntLink> page.
   </p>
 
   <p>
@@ -167,19 +176,19 @@ function MasterPlanPage() {
   </p>
 
   <h2 className="text-2xl font-bold">
-    Retail and Integrated Development Planning
+    Amenity and Access Planning
   </h2>
 
   <p>
-    The <strong>retail facilities at My Home Anandam</strong> will be located near the entrance to the development; this will create a clear separation between the residential area and the commercial-facing portion of the development.
+    The master plan should clearly show how residents move from each tower to the clubhouse, landscaped areas and shared amenities.
   </p>
 
   <p>
-    Depending upon the type of business(es) that ultimately open in this area, it could offer easy access to some of your daily needs. It is recommended that buyers review the approved project documentation to determine the exact location, access arrangements, operating conditions and relationship with residential entrances for the proposed commercial/office component of the development. Traffic flow and noise levels can be affected by the location of retail activity, loading areas, parking and service access.
+    Buyers should review the approved project documentation to determine the exact location of shared facilities, access arrangements and the relationship between pedestrian routes, parking and service access.
   </p>
 
   <p>
-    Therefore, it is especially important to evaluate these factors when considering purchasing an apartment located near the entrance to the development or near a commercial zone.
+    Therefore, it is especially important to evaluate these factors when considering an apartment near the entrance or a shared amenity zone.
   </p>
 
   <h2 className="text-2xl font-bold">
@@ -216,15 +225,19 @@ function MasterPlanPage() {
       <strong>Amenities:</strong> The location of the clubhouse and shared facilities.
     </li>
     <li>
-      <strong>Retail access:</strong> The separation between residential circulation and commercial activity.
+      <strong>Amenity access:</strong> The links between residential circulation and shared facilities.
     </li>
     <li>
-      <strong>Approvals:</strong> The sanctioned plan, applicable RERA registration and other required project approvals.
+      <strong>Approvals:</strong> The sanctioned plan, RERA application status and other required project approvals.
     </li>
   </ul>
 
   <p>
-    Since <strong>My Home Anandam</strong> is currently in the <strong>pre-launch phase</strong>, the final approved layout may contain details that differ from preliminary information. Buyers should rely on the latest official documents when evaluating the development. For indicative costs, see the <IntLink href="/price">My Home Anandam price</IntLink> page.
+    Since <strong>My Home Anandam</strong> is currently in the <strong>pre-launch phase</strong>, the final approved layout may contain details that differ from preliminary information. Buyers should rely on the latest official documents when evaluating the development. Check the <IntLink href="/rera">My Home Anandam RERA</IntLink> status and <IntLink href="/launch-date">launch date</IntLink>. For indicative costs, see the <IntLink href="/price">My Home Anandam price</IntLink> page, and view the <IntLink href="/gallery">My Home Anandam gallery</IntLink> for proposed project visuals.
+  </p>
+
+  <p>
+    For additional project guidance, read the <IntLink href="/#blogs">latest My Home Anandam articles</IntLink>.
   </p>
 </div>
 <div className="space-y-6 text-gray-800 mt-6">
@@ -235,7 +248,7 @@ function MasterPlanPage() {
   </h3>
 
   <p>
-    As per the My Home Anandam master plan, the project is being developed on approximately 52.5 acres on Whitefield–Hoskote Main Road in East Bengaluru.
+    As per the My Home Anandam project details, the project is being developed on 52 acres on Whitefield–Hoskote Main Road in East Bengaluru.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -243,7 +256,7 @@ function MasterPlanPage() {
   </h3>
 
   <p>
-    The My Home Anandam master plan includes 27 residential towers with more than 5,200 residential units.
+    My Home Anandam comprises 8 residential towers with approximately 1,840 homes. Each tower offers 4 or 6 apartments per floor.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -251,15 +264,15 @@ function MasterPlanPage() {
   </h3>
 
   <p>
-    The proposed development includes a clubhouse of approximately 110,000 sq. ft. and more than 250 planned amenities across the community.
+    The proposed development includes a 50,000 sq. ft. clubhouse and 40+ indoor and outdoor amenities across the community.
   </p>
 
   <h3 className="text-xl font-bold">
-    4. Does the My Home Anandam master plan include retail spaces?
+    4. How many apartments are there on each floor?
   </h3>
 
   <p>
-    Yes. Retail facilities are planned near the entrance of the development, separating the commercial-facing area from the residential zone.
+    Each tower offers 4 or 6 apartments per floor.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -267,7 +280,7 @@ function MasterPlanPage() {
   </h3>
 
   <p>
-    No. My Home Anandam is in the pre-launch phase, so the final approved master plan may differ from preliminary information. Buyers should rely on the latest official documents and RERA registration.
+    No. My Home Anandam is in the pre-launch phase, so the final approved master plan may differ from preliminary information. Buyers should rely on the latest official documents and RERA application status.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -275,7 +288,7 @@ function MasterPlanPage() {
   </h3>
 
   <p>
-    You can request the My Home Anandam master plan using the Download option on this page. The official approved layout will be shared once the project launches.
+    You can request the <IntLink href="/brochure">My Home Anandam brochure</IntLink> using the Download option on this page. The official approved layout will be shared once the project launches.
   </p>
 </div>
         </div>

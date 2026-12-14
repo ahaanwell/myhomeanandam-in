@@ -26,7 +26,7 @@ export default function ReraLegalAndApproval() {
               loading="lazy"
             />
   <p>
-    One of the most important things buyers should check before making a financial commitment is <strong>My Home Anandam's legal standing</strong>. In preliminary listings, the project is shown as an upcoming residential development. The registration information in those listings shows that Karnataka RERA details are either being prepared or are still awaited.
+    One of the most important things buyers should check before making a financial commitment is <strong>My Home Anandam's legal standing</strong>. The project status is pre-launch, and <strong>Karnataka RERA approval has been applied for</strong>.
   </p>
 
   <p>
@@ -41,14 +41,14 @@ export default function ReraLegalAndApproval() {
     <strong>Karnataka RERA</strong> is the organization that you should talk to about a project in Bengaluru.
   </p>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
     <tbody>
       <tr>
         <td className="border border-gray-300 px-4 py-2">
-          <strong>RERA registration number</strong>
+          <strong>RERA application status</strong>
         </td>
         <td className="border border-gray-300 px-4 py-2">
-          Awaited / Under Process
+          RERA Applied
         </td>
       </tr>
       <tr>
@@ -72,7 +72,7 @@ export default function ReraLegalAndApproval() {
           <strong>Registration status</strong>
         </td>
         <td className="border border-gray-300 px-4 py-2">
-          Applied / Awaited
+          RERA Applied
         </td>
       </tr>
       <tr>
@@ -80,7 +80,7 @@ export default function ReraLegalAndApproval() {
           <strong>Approved layout status</strong>
         </td>
         <td className="border border-gray-300 px-4 py-2">
-          Reported BDA Approval; verify for specific tower/phase
+          To be verified from the latest official project documents
         </td>
       </tr>
       <tr>
@@ -88,7 +88,7 @@ export default function ReraLegalAndApproval() {
           <strong>Development authority</strong>
         </td>
         <td className="border border-gray-300 px-4 py-2">
-          <ExtLink href="https://bdabangalore.org/">Bangalore Development Authority (BDA)</ExtLink> - Reported
+          <ExtLink href="https://bdabangalore.org/">Bangalore Development Authority (BDA)</ExtLink> - verify from official documents
         </td>
       </tr>
       <tr>
@@ -120,7 +120,7 @@ export default function ReraLegalAndApproval() {
           <strong>Official documents</strong>
         </td>
         <td className="border border-gray-300 px-4 py-2">
-          Refer to individual project K-RERA registration
+          Verify the current application status on the official Karnataka RERA portal
         </td>
       </tr>
       <tr>

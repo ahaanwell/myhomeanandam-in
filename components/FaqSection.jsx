@@ -16,24 +16,24 @@ export default function FaqSection() {
         </h2>
         <div className="w-full h-px bg-gray-200 mb-6" />
         <div className="space-y-6 text-gray-800 ">
-  <h3 className="text-xl font-bold">What is the entire township area of My Home Anandam Whitefield?</h3>
+  <h3 className="text-xl font-bold">What is the entire project area of My Home Anandam Whitefield?</h3>
   <p>
-    The project covers around <strong>53 acres</strong>, including 45 acres of residential development and 8 acres of commercial space, with approximately <IntLink href="/master-plan">70% open space</IntLink>.
+    The project covers <strong>52 acres</strong>, with approximately <IntLink href="/master-plan">80% open space</IntLink>.
   </p>
 
   <h3 className="text-xl font-bold">How many towers and flats are there at My Home Anandam Whitefield?</h3>
   <p>
-    The township will have <strong>27 buildings</strong> in total, including 8 towers in the initial phase, as well as around 5,000 houses across the complex.
+    The project has <strong>8 towers</strong> with approximately <strong>1,840 homes</strong>. Each tower offers 4 or 6 apartments per floor.
   </p>
 
   <h3 className="text-xl font-bold">What is the current project status?</h3>
   <p>
-    <strong>My Home Codename Anandam</strong> is a new launch project, with possession scheduled for 2029.
+    <strong>My Home Anandam</strong> is a pre-launch apartment project. Possession details are coming soon.
   </p>
 
-  <h3 className="text-xl font-bold">What is the RERA number for My Home Anandam Whitefield?</h3>
+  <h3 className="text-xl font-bold">What is the RERA status for My Home Anandam Whitefield?</h3>
   <p>
-    The project is now in the Expression of Interest (EOI) stage, while <strong>Karnataka RERA</strong> registration is pending. Buyers should check the status on the official Karnataka RERA site before making any payments.
+    <strong>Karnataka RERA</strong> approval has been applied for. Buyers should verify the current registration status on the official Karnataka RERA portal before making any payment.
   </p>
 
   <h3 className="text-xl font-bold">How can I get the most recent brochure for My Home Anandam Whitefield?</h3>

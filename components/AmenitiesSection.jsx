@@ -21,11 +21,11 @@ export default function AmenitiesSection() {
 
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    <IntLink href="/amenities">Amenities</IntLink> are an important part of the proposed <strong>My Home Anandam</strong> development. The township is planned to combine residential towers with recreational facilities, fitness areas, landscaped spaces and community infrastructure.
+    <IntLink href="/amenities">Amenities</IntLink> are an important part of the proposed <strong>My Home Anandam</strong> development. The apartment community is planned to combine residential towers with recreational facilities, fitness areas, landscaped spaces and community infrastructure.
   </p>
 
   <p>
-    The project information refers to an extensive amenity offering, with listings mentioning <strong>more than 230 facilities</strong> and some preliminary descriptions referring to <strong>more than 250</strong>. The final number and list of amenities should be confirmed in the approved project documents and official brochure.
+    The proposed development includes <strong>40+ indoor and outdoor amenities</strong>, supported by a <strong>50,000 sq. ft. clubhouse</strong>. The final amenity list should be confirmed in the approved project documents and official brochure.
   </p>
 
   <p>
@@ -38,7 +38,7 @@ export default function AmenitiesSection() {
         <div className="space-y-6 text-gray-800 mt-6">
   <h3 className="text-xl font-bold">Proposed Amenities at My Home Anandam</h3>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
     <thead>
       <tr>
         <th className="border border-gray-300 px-4 py-2">Amenity Category</th>

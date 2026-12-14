@@ -37,7 +37,7 @@ const FAQS = [
   },
   {
     q: "Are schools, hospitals and shopping available near My Home Anandam?",
-    a: "Buyers should verify nearby schools, hospitals and daily-needs stores along with realistic travel times. My Home Anandam also plans retail facilities at the front of the development.",
+    a: "Buyers should verify nearby schools, hospitals and daily-needs stores along with realistic travel times.",
   },
   {
     q: "Is My Home Anandam a good location for investment?",

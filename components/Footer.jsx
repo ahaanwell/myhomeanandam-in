@@ -1,4 +1,5 @@
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaTwitter, FaYoutube } from "react-icons/fa";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -73,6 +74,29 @@ export default function Footer() {
             >
               <FaYoutube size={14} />
             </a>
+          </div>
+
+          <div className="border-t border-gray-200"></div>
+
+          <div className="flex flex-wrap justify-center gap-5">
+            <Link
+              href="/privacy-policy"
+              className="text-sm font-medium text-gray-600 hover:text-primary hover:underline"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href="/disclaimer"
+              className="text-sm font-medium text-gray-600 hover:text-primary hover:underline"
+            >
+              Disclaimer
+            </Link>
+            <Link
+              href="/contact"
+              className="text-sm font-medium text-gray-600 hover:text-primary hover:underline"
+            >
+              Contact
+            </Link>
           </div>
 
           <div className="border-t border-gray-200"></div>

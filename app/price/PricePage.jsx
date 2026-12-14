@@ -7,13 +7,21 @@ import { ExtLink, IntLink } from "@/components/SeoLinks";
 const projectDetails = [
   ["Project Name", "My Home Anandam"],
   ["Developer", "My Home Group"],
+  ["Project Type", "Apartment"],
   ["Location", "Whitefield–Hoskote Road, East Bengaluru"],
-  ["Land Area", "52.5 Acres"],
-  ["Towers", "27 Towers"],
-  ["Total Units", "5200+ Units"],
+  ["Land Area", "52 Acres"],
+  ["Towers", "8 Towers"],
+  ["Tower Floors", "38 to 44 Storeys"],
+  ["Floor Structure", "3B + G + 38 to 48"],
+  ["Total Units", "Approximately 1,840 Homes"],
+  ["Unit Sizes", "1,200 to 2,600 sq. ft."],
+  ["Open Space", "80%"],
+  ["Car Parking", "1,636 Spaces Proposed"],
   ["Configurations", "2, 3 & 4 BHK Apartments"],
-  ["Price", "On Request"],
-  ["Project Status", "Pre Launch 2027"],
+  ["Price", "₹1.67 Cr* Onwards"],
+  ["Approvals", "RERA Applied"],
+  ["Project Status", "Pre Launch"],
+  ["Possession", "Coming Soon"],
 ];
 
 function PricePage() {
@@ -24,9 +32,10 @@ function PricePage() {
           <PageHero title={"Price"} />
         </div>
         <div className="max-w-5xl mx-auto py-10">
-          <h1 className="text-2xl md:text-3xl font-bold text-gray-800 text-center">
+          <h1 className="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-2">
             My Home Anandam Price
           </h1>
+          <div className="w-full h-px bg-gray-200 mb-6" />
           <DownloadActions/>
           <div className="space-y-6 text-gray-800 mt-6">
   <p>
@@ -34,13 +43,13 @@ function PricePage() {
   </p>
 
   <p>
-    <IntLink href="/">My Home Anandam</IntLink> is being developed by <ExtLink href="https://www.myhomeconstructions.com/">My Home Group</ExtLink> on approximately <strong>52.5 acres</strong> and will include <strong>27 residential towers</strong>, numerous common areas and retail spaces. By understanding the size of proposed <strong>2, 3 &amp; 4 BHK apartments</strong> and what may affect the cost of a property, buyers can begin to develop a budget prior to the announcement of official pricing.
+    <IntLink href="/">My Home Anandam</IntLink> is being developed by <IntLink href="/my-home-group">My Home Group</IntLink> on <strong>52 acres</strong> with <strong>8 residential towers</strong> and approximately <strong>1,840 homes</strong>. By understanding the size of proposed <strong>2, 3 &amp; 4 BHK apartments</strong> and what may affect the cost of a property, buyers can begin to develop a budget.
   </p>
 
   <figure className="space-y-2">
     <Image
       src="/images/banners/my-home-anandam.webp"
-      alt="My Home Anandam price – aerial view of 2, 3 & 4 BHK apartment towers on Whitefield–Hoskote Road, Bengaluru"
+      alt="My Home Anandam price – aerial view of 2, 3 & 4 BHK apartment towers on Whitefield–Hoskote Main Road, Bengaluru"
       title="My Home Anandam Price"
       width={1200}
       sizes="(max-width: 1024px) 100vw, 1024px"
@@ -60,7 +69,7 @@ function PricePage() {
     Before comparing the <strong>My Home Anandam price</strong>, here is a quick overview of the key project details. You can also explore the <IntLink href="/master-plan">My Home Anandam master plan</IntLink> to see how the towers and open spaces are laid out across the site.
   </p>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
     <caption className="sr-only">My Home Anandam project details</caption>
     <tbody>
       {projectDetails.map(([label, value]) => (
@@ -87,7 +96,7 @@ function PricePage() {
   </p>
 
   <p>
-    The developer's official price sheet will be the best source to compare different units. Since this is <strong>My Home Group's first residential development in Bengaluru</strong>, buyers may also want to review the initial launch terms, booking conditions and any introductory pricing when they are made available.
+    The developer's official price sheet will be the best source to compare different units. Since this is <strong>My Home Group's first residential development in Bengaluru</strong>, buyers may also want to review the initial launch terms, booking conditions and any <IntLink href="/offers">offers</IntLink> when they are made available.
   </p>
 
   <h2 className="text-2xl font-bold">
@@ -98,7 +107,7 @@ function PricePage() {
     The proposed apartment configurations provide a starting point for understanding the potential cost differences between unit types. The following table summarises the indicative sizes currently available. For room-wise layouts, see the <IntLink href="/floor-plan">My Home Anandam floor plans</IntLink>.
   </p>
 
-  <table className="w-full border-collapse border border-gray-300 text-left">
+  <table className="responsive-table block sm:table w-full border-collapse border border-gray-300 text-left">
     <caption className="sr-only">My Home Anandam apartment sizes and price considerations</caption>
     <thead>
       <tr>
@@ -191,10 +200,10 @@ function PricePage() {
       <strong>Apartment size:</strong> Larger units generally involve a higher total purchase cost, although the rate per square foot may vary.
     </li>
     <li>
-      <strong>Floor and view:</strong> Floor level, orientation and views may influence the price of individual units.
+      <strong>Floor and view:</strong> Floor level, orientation and views may influence the price of individual units. Understand <IntLink href="/what-are-floor-rise-and-plc-preferential-location-charges">floor-rise and PLC charges</IntLink> before comparing quotations.
     </li>
     <li>
-      <strong>Tower and location:</strong> The distance from retail areas, <IntLink href="/amenities">amenities</IntLink>, access points and other shared facilities may affect buyer preferences.
+      <strong>Tower and location:</strong> The distance from <IntLink href="/amenities">amenities</IntLink>, access points and other shared facilities may affect buyer preferences.
     </li>
     <li>
       <strong>Payment plan:</strong> The timing of instalments and booking conditions can influence cash-flow requirements.
@@ -213,7 +222,7 @@ function PricePage() {
   </h2>
 
   <p>
-    The quoted base price of the apartment may not be the total amount that will be paid by a buyer. Prior to booking, ask for an itemised <strong>My Home Anandam cost sheet</strong> which lists all of the costs associated with purchasing the apartment.
+    The quoted base price of the apartment may not be the total amount that will be paid by a buyer. Prior to booking, ask for an itemised <IntLink href="/cost-sheet">My Home Anandam cost sheet</IntLink> which lists all of the costs associated with purchasing the apartment.
   </p>
 
   <figure className="space-y-2 max-w-xl mx-auto">
@@ -231,11 +240,11 @@ function PricePage() {
   </figure>
 
   <p>
-    These costs can include: registration &amp; stamp duty (see the <ExtLink href="https://igr.karnataka.gov.in/">Karnataka Department of Stamps and Registration</ExtLink>); applicable <ExtLink href="https://www.gst.gov.in/">GST</ExtLink>; parking charges (if they are separate from the purchase price); maintenance deposit; clubhouse related charges (if applicable); and any other fees that have been disclosed. Each of these items will vary based upon the legal status of the project, the terms of the transaction, and the laws in effect at the time of the transaction.
+    These costs can include: <IntLink href="/gst-stamp-duty-and-registration-charges">GST, stamp duty and registration</IntLink> (see the <ExtLink href="https://igr.karnataka.gov.in/">Karnataka Department of Stamps and Registration</ExtLink>); parking charges (if they are separate from the purchase price); <IntLink href="/maintenance-charges-monthly-and-annual-cost">maintenance charges</IntLink>; clubhouse related charges (if applicable); and any other fees that have been disclosed. Review <IntLink href="/what-are-the-hidden-charges-when-buying-a-flat">hidden charges when buying a flat</IntLink> before booking. Each of these items will vary based upon the legal status of the project, the terms of the transaction, and the laws in effect at the time of the transaction.
   </p>
 
   <p>
-    Buyers should also review the proposed payment schedule and understand the penalties for late payments, cancellations, and modifications to the contract. Comparing the complete cost sheets of different apartment configurations is a much better way to budget than comparing only the headline prices.
+    Buyers should also review the <IntLink href="/payment-plan">My Home Anandam payment plan</IntLink> and understand the penalties for late payments, cancellations, and modifications to the contract. For the initial payment, check the <IntLink href="/how-much-is-the-booking-amount">booking amount</IntLink>. Comparing the complete cost sheets of different apartment configurations is a much better way to budget than comparing only the headline prices.
   </p>
 
   <h2 className="text-2xl font-bold">
@@ -243,11 +252,11 @@ function PricePage() {
   </h2>
 
   <p>
-    The project's size, types of apartments offered, and its integration of both residential and retail uses will all be factors to consider; however, none of these alone can determine if an individual unit provides good value.
+    The project's size and types of apartments offered will be factors to consider; however, none of these alone can determine if an individual unit provides good value.
   </p>
 
   <p>
-    To assess this, you need to have confirmed pricing, detailed plans, approvals and compare the unit to similar ones in the local market. Prior to committing financially, buyers should confirm the approved project details, applicable RERA registration, carpet area, possession timeline and payment terms. Since <strong>My Home Anandam</strong> is currently in the <strong>pre-launch phase</strong>, these details should be verified using official documentation once it becomes available.
+    To assess this, you need to have confirmed pricing, detailed plans, approvals and compare the unit to similar ones in the local market. Prior to committing financially, buyers should confirm the approved project details, RERA application status, carpet area, possession timeline and payment terms. Since <strong>My Home Anandam</strong> is currently in the <strong>pre-launch phase</strong>, these details should be verified using official documentation once it becomes available. View the <IntLink href="/gallery">My Home Anandam gallery</IntLink> for proposed project visuals and read the <IntLink href="/#blogs">latest My Home Anandam articles</IntLink> for updated guidance.
   </p>
 </div>
 <div className="space-y-6 text-gray-800 mt-6">
@@ -258,7 +267,7 @@ function PricePage() {
   </h3>
 
   <p>
-    The official My Home Anandam price list has not been released yet, as the project is in the pre-launch stage. Buyers should obtain the latest price list and cost sheet directly from the developer.
+    The official My Home Anandam price list has not been released yet, as the project is in the <IntLink href="/launch-date">pre-launch stage</IntLink>. Buyers should obtain the latest price list and cost sheet directly from the developer.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -290,7 +299,7 @@ function PricePage() {
   </h3>
 
   <p>
-    This has not been confirmed. Buyers should request an itemised quotation showing the base price, applicable GST, stamp duty and registration charges, parking and other charges.
+    This has not been confirmed. Buyers should request an itemised quotation showing the base price, applicable GST, stamp duty and registration charges, parking and other charges. For a detailed explanation, read the <IntLink href="/faq">My Home Anandam FAQ</IntLink>.
   </p>
 
   <h3 className="text-xl font-bold">
@@ -298,7 +307,7 @@ function PricePage() {
   </h3>
 
   <p>
-    Yes. My Home Anandam is in the pre-launch stage with launch updates expected in 2027. Buyers should verify the latest approvals and RERA registration details before booking.
+    Yes. My Home Anandam is in the pre-launch stage. Buyers should verify the latest approvals and RERA application status before booking.
   </p>
 </div>
         </div>
